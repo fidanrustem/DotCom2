@@ -51,7 +51,7 @@ public class GameHelper {
                         success = false; // failure
                     }
                 } else { // found already used location
-                    // System.out.print(“ used “ + location);
+                     System.out.print(" used " + location);
                     success = false; // failure
                 }
             }
@@ -60,7 +60,7 @@ public class GameHelper {
         int x = 0; // turn location into alpha coords
         int row = 0;
         int column = 0;
-        // System.out.println(“\n”);
+        System.out.println("\n");
         while (x < comSize) {
             grid[coords[x]] = 1; // mark master grid pts. as ‘used’
             row = (int) (coords[x] / gridLength); // get row value
